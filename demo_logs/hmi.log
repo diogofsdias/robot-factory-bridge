@@ -1,0 +1,27 @@
+HMI running with live factories: http://localhost:8080   (Ctrl+C to stop)
+close_session was called but connection is closed
+close_secure_channel was called but connection is closed
+disconnect_socket was called but connection is closed
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 
+close_session but connection wasn't established
+close_secure_channel was called but connection is closed
+Failed to connect 

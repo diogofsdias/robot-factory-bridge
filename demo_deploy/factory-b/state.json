@@ -1,0 +1,14 @@
+{
+  "factory": "factory-b",
+  "active": "v1.0.0",
+  "previous": null,
+  "history": [
+    {
+      "time": "2026-11-21 16:44:19",
+      "version": "v1.0.0",
+      "action": "init",
+      "result": "activated",
+      "detail": "initial release"
+    }
+  ]
+}

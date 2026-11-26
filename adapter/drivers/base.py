@@ -8,6 +8,9 @@ class Driver(ABC):
     `address` is whatever the protocol uses (an OPC UA browse path, a Modbus
     register number). It comes from the factory's YAML config.
     """
+    #Demands for each communication protocol to implement the following methods to read and write values from/to the factory's hardware. 
+    #The Adapter class will use these methods to interact with the factory without needing to know the details of the underlying protocol.
+    #Basicallz a Driver is the translater between the code and a communication protocol.
 
     @abstractmethod
     async def connect(self) -> None: ...

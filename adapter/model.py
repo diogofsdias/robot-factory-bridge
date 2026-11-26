@@ -9,14 +9,15 @@ class Status(IntEnum):
     FAULT = 2
     ESTOPPED = 3
 
-
-@dataclass(frozen=True)
+#Role to to make canonical tags unchangable while running
+@dataclass(frozen=True) 
 class TagSpec:
     kind: type  # bool or int
     writable: bool
 
 
 # Every factory config must map ALL of these canonical tags.
+# Add here all the canonical tags for the robot for every factory
 CANONICAL_TAGS: dict[str, TagSpec] = {
     "start": TagSpec(bool, writable=True),
     "estop": TagSpec(bool, writable=True),

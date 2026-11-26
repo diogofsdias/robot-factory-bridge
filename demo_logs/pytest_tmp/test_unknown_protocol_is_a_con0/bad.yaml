@@ -1,0 +1,4 @@
+name: x
+protocol: carrier-pigeon
+connection: {}
+tags: {start: 0, estop: 1, status: 2, cycle_count: 3}

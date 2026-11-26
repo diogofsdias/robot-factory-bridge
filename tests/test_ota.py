@@ -74,8 +74,12 @@ def test_tampered_bundle_is_rejected(tmp_path):
 
 def test_bundle_still_verifies_after_windows_line_endings(tmp_path):
     b = make_bundle(tmp_path, "v1.1.0")
-    (b / CONFIG).write_bytes((b / CONFIG).read_bytes().replace(b"\n", b"\r\n"))
+    original = (b / CONFIG).read_bytes()
+    lf = original.replace(b"\r\n", b"\n")  # start from LF whatever this OS wrote
+    (b / CONFIG).write_bytes(lf.replace(b"\n", b"\r\n"))  # what git autocrlf does
     assert verify(b).version == "v1.1.0"
+    (b / CONFIG).write_bytes(lf)
+    assert verify(b).version == "v1.1.0"  # and back to LF
 
 
 def test_unsafe_version_and_manifest_are_refused(tmp_path):

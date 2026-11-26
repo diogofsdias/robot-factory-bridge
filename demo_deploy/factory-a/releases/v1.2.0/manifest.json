@@ -1,0 +1,7 @@
+{
+  "factory": "factory-a",
+  "version": "v1.2.0",
+  "sha256": "e4ed171a29b55cff5d742905c73e1c6252be7bd5a692303f396923c7dd55e2f3",
+  "notes": "broken on purpose: status node Station/StatusCode does not exist",
+  "created": "2026-11-21 16:35:45"
+}

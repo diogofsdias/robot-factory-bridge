@@ -1,0 +1,4 @@
+name: x
+protocol: modbus
+connection: {host: h}
+tags: {start: 0, estop: 1, status: 2, cycle_count: 3, speed: 4}

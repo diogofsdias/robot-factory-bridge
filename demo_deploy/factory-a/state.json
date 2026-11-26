@@ -1,0 +1,35 @@
+{
+  "factory": "factory-a",
+  "active": "v1.1.0",
+  "previous": "v1.0.0",
+  "history": [
+    {
+      "time": "2026-11-21 16:44:19",
+      "version": "v1.0.0",
+      "action": "init",
+      "result": "activated",
+      "detail": "initial release"
+    },
+    {
+      "time": "2026-11-21 16:44:44",
+      "version": "v1.1.0",
+      "action": "deploy",
+      "result": "activated",
+      "detail": "replaced v1.0.0"
+    },
+    {
+      "time": "2026-11-21 16:44:53",
+      "version": "v1.2.0",
+      "action": "deploy",
+      "result": "rejected",
+      "detail": "pre-flight failed: ConnectionError: read error at address 'Station/StatusCode': no such register on this factory"
+    },
+    {
+      "time": "2026-11-21 16:45:26",
+      "version": "v1.2.0",
+      "action": "deploy",
+      "result": "rolled_back",
+      "detail": "service gate failed: service gate timed out: service reports release v1.2.0, connected=False (ConnectionError: read error at address 'Station/StatusCode': no such register on this factory); restored v1.1.0"
+    }
+  ]
+}

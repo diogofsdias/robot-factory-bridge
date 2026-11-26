@@ -1,0 +1,12 @@
+name: factory-a
+protocol: opcua
+connection:
+  url: opc.tcp://localhost:4840/factory/
+  namespace: urn:factory:a
+tags:
+  start: Station/Start
+  estop: Station/EStop
+  status: Station/StatusCode
+  cycle_count: Station/CycleCount
+
+# v1.2.0: BROKEN on purpose, status points at an OPC UA node that does not exist

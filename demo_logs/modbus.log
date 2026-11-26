@@ -1,0 +1,2 @@
+INFO:factory-b:Factory B (Modbus TCP) listening on 0.0.0.0:5020
+INFO:pymodbus.logging:Server listening.
